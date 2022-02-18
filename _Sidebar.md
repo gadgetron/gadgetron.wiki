@@ -2,7 +2,7 @@
 * [Home](https://github.com/gadgetron/gadgetron/wiki)
 
 ## Installation
-* https://github.com/gadgetron/gadgetron/wiki/Linux-Installation-(Gadgetron-4)
+* [Linux Installation](https://github.com/gadgetron/gadgetron/wiki/Linux-Installation-(Gadgetron-4))
 * CONDA installation to come
 
 ## Documentation
