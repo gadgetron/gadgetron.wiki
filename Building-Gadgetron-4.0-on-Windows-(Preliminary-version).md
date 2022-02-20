@@ -12,9 +12,9 @@ Open powershell and navigate to where vcpkg is installed
  $env:VCPKG_DEFAULT_TRIPLET = 'x64-windows'
 .\vcpkg install boost fftw3 armadillo plplot pugixml openblas ismrmrd python3 hdf5 range-v3 libxml2 libxslt dcmtk nlohmann-json rocksdb
 ```
-
+Use the Gadgetron 4.1 Branch.
 ```
-git clone https://github.com/gadgetron/gadgetron.git 
+git clone -b 4.1 https://github.com/gadgetron/gadgetron.git 
 ```
 
 Open the folder in Visual Studio 2019. Once CMake is done, right click the CMakeLists.txt and select "CMake Settings". 
