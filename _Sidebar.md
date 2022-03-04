@@ -34,5 +34,3 @@
 * [Linux-RHEL-CentOS-Installation](https://github.com/gadgetron/gadgetron/wiki/Linux-RHEL-CentOS-Installation-(Deprecated))
 ### Documentation
 * [Matlab-gadgets](https://github.com/gadgetron/gadgetron/wiki/Matlab-Gadgets-(Deprecated))
-### Implementation
-* [Eclipse (Linux) Visual Debugging](https://github.com/gadgetron/gadgetron/wiki/Visual-debug-Gadgetron-in-Ubuntu-using-Eclipse)
