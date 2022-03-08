@@ -29,7 +29,6 @@
 
 ## Archive
 ### Installation
-* [Linux-Installation 3.17](https://github.com/gadgetron/gadgetron/wiki/Linux-Installation-(Gadgetron-3.17))
 * [Linux-RHEL-CentOS-Installation](https://github.com/gadgetron/gadgetron/wiki/Linux-RHEL-CentOS-Installation-(Deprecated))
 ### Documentation
 * [Matlab-gadgets](https://github.com/gadgetron/gadgetron/wiki/Matlab-Gadgets-(Deprecated))
