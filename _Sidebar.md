@@ -28,7 +28,5 @@
 * [Gadgetron with Matlab](https://github.com/gadgetron/gadgetron/wiki/Using-Matlab-with-Gadgetron)
 
 ## Archive
-### Installation
-* [Linux-RHEL-CentOS-Installation](https://github.com/gadgetron/gadgetron/wiki/Linux-RHEL-CentOS-Installation-(Deprecated))
 ### Documentation
 * [Matlab-gadgets](https://github.com/gadgetron/gadgetron/wiki/Matlab-Gadgets-(Deprecated))
