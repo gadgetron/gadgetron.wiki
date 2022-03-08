@@ -18,7 +18,6 @@
 * [GT + Matlab in Docker](https://github.com/gadgetron/gadgetron/wiki/Using-Matlab-with-Gadgetron-in-Docker)
 
 ## Gadgetron Conventions
-* [Coding guideline](https://github.com/gadgetron/gadgetron/wiki/Gadgetron-coding-Guideline-(Preliminary-version))
 * [Integration-tests](https://github.com/gadgetron/gadgetron/wiki/Integration-test-in-Gadgetron)
 * [Simple-Array-File-Format](https://github.com/gadgetron/gadgetron/wiki/Simple-Array-File-Format)
 
