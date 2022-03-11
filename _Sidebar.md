@@ -22,7 +22,6 @@
 * [Simple-Array-File-Format](https://github.com/gadgetron/gadgetron/wiki/Simple-Array-File-Format)
 
 ## Walkthroughs
-* [Gadgetron-Hello-World](https://github.com/gadgetron/gadgetron/wiki/Gadgetron-Hello-World)
 * [Basic-2D-FFT-MRI (2017)](https://github.com/gadgetron/gadgetron/wiki/Basic-2D-FFT-MRI)
 * [Gadgetron with Matlab](https://github.com/gadgetron/gadgetron/wiki/Using-Matlab-with-Gadgetron)
 
